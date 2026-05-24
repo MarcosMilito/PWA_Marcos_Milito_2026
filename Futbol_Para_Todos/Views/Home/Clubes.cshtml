@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Clubes";
+}
+
+<h1 class="text-center bg-dark text-white p-3 mb-4 rounded">
+    Información General
+</h1>
+
+<div class="row g-3">
+    <div class="col-12 col-md-6">
+        <div class="card h-100 shadow-sm">
+            <img src="https://elargentinodiario.com.ar/wp-content/uploads/2025/01/wp-173697604525733011862749687485.jpg" class="card-img-top" alt="Tabla anual">
+            <div class="card-body">
+                <h5 class="card-title">Tabla Anual</h5>
+                <p class="card-text">Consultá las posiciones principales del campeonato.</p>
+                <a asp-controller="Home" asp-action="Tablas" class="btn btn-primary">Ver tabla</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+        <div class="card h-100 shadow-sm">
+            <img src="https://static01.nyt.com/images/2021/07/09/sports/09rorynewsletter-ESP-00/09rory-top2-mediumSquareAt3X-v2.jpg" class="card-img-top" alt="Destacados">
+            <div class="card-body">
+                <h5 class="card-title">Futbolistas destacados</h5>
+                <p class="card-text">Goleadores y asistidores del torneo.</p>
+                <a asp-controller="Home" asp-action="Destacados" class="btn btn-primary">Ver destacados</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+        <div class="card h-100 shadow-sm">
+            <img src="https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg" class="card-img-top" alt="Próximos partidos">
+            <div class="card-body">
+                <h5 class="card-title">Próximos partidos</h5>
+                <p class="card-text">Conocé fechas, horarios y estadios.</p>
+                <a asp-controller="Home" asp-action="Proximos" class="btn btn-primary">Ver partidos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+        <div class="card h-100 shadow-sm">
+            <img src="https://i.pinimg.com/736x/95/d0/28/95d028d025dce543f046ee4468f3fbcc.jpg" class="card-img-top" alt="Tienda">
+            <div class="card-body">
+                <h5 class="card-title">Tienda</h5>
+                <p class="card-text">Comprá camisetas, botines y accesorios.</p>
+                <a asp-controller="Home" asp-action="Tienda" class="btn btn-primary">Ir a tienda</a>
+            </div>
+        </div>
+    </div>
+</div>

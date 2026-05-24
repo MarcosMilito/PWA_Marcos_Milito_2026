@@ -1,0 +1,292 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* ===== DISEÑO GENERAL FUTBOL PARA TODOS ===== */
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.75)), url('/img/fondo-futbol.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #f8fafc;
+}
+
+/* Navbar más profesional */
+.navbar {
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.nav-link {
+    color: #dbeafe !important;
+    font-weight: 500;
+}
+
+    .nav-link:hover {
+        color: #38bdf8 !important;
+    }
+
+/* Contenedor principal */
+main.container {
+    max-width: 1100px;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5 {
+    color: #ffffff;
+    font-weight: 800;
+}
+
+h1 {
+    letter-spacing: 0.5px;
+}
+
+/* Hero principal */
+.hero-box,
+.bg-dark {
+    background: rgba(15, 23, 42, 0.88) !important;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 18px !important;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Cards y recuadros */
+.card {
+    background: rgba(15, 23, 42, 0.88);
+    color: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card p,
+.card-text {
+    color: #dbeafe;
+}
+
+.card strong {
+    color: #ffffff;
+}
+
+/* Imágenes de cards */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+/* Video */
+.ratio,
+video {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #0ea5e9;
+    border-color: #0ea5e9;
+    font-weight: 700;
+    border-radius: 12px;
+}
+
+    .btn-primary:hover {
+        background-color: #0284c7;
+        border-color: #0284c7;
+    }
+
+.btn-success {
+    font-weight: 700;
+    border-radius: 12px;
+}
+
+.btn-danger {
+    font-weight: 700;
+    border-radius: 12px;
+}
+
+/* Formularios */
+.form-control,
+.form-select {
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.45);
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #38bdf8;
+        box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+    }
+
+/* Tablas */
+.table {
+    background: rgba(15, 23, 42, 0.9);
+    color: #f8fafc;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+    .table th {
+        background-color: #020617 !important;
+        color: #ffffff;
+    }
+
+    .table td {
+        color: #e5e7eb;
+        vertical-align: middle;
+    }
+
+/* Alertas */
+.alert {
+    border-radius: 14px;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer,
+footer {
+    background-color: rgba(15, 23, 42, 0.95);
+    color: #cbd5e1 !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+    footer a {
+        color: #38bdf8;
+    }
+
+/* Separación general */
+section {
+    margin-bottom: 28px;
+}
+
+
+.table {
+    background-color: rgba(15, 23, 42, 0.92) !important;
+    color: #f8fafc !important;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #020617 !important;
+    color: #ffffff !important;
+    border-color: rgba(148, 163, 184, 0.25) !important;
+}
+
+.table tbody tr {
+    background-color: rgba(15, 23, 42, 0.75) !important;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: rgba(30, 41, 59, 0.85) !important;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(14, 165, 233, 0.22) !important;
+}
+
+.table td {
+    color: #e5e7eb !important;
+    border-color: rgba(148, 163, 184, 0.22) !important;
+}
+
+.table td strong {
+    color: #ffffff !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    color: #e5e7eb !important;
+    background-color: rgba(15, 23, 42, 0.75) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+    color: #e5e7eb !important;
+    background-color: rgba(30, 41, 59, 0.85) !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+    color: #ffffff !important;
+    background-color: rgba(14, 165, 233, 0.25) !important;
+}
+
+.card {
+    background: rgba(15, 23, 42, 0.92) !important;
+    color: #f8fafc !important;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.card h1,
+.card h2,
+.card h3,
+.card h4,
+.card h5 {
+    color: #ffffff !important;
+}
+
+.card p,
+.card td,
+.card th {
+    color: #e5e7eb;
+}
+
+/* ===== CARDS DE CLUBES MÁS GRANDES ===== */
+
+.card {
+    min-height: 420px;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}

@@ -1,0 +1,30 @@
+﻿@model List<Partido>
+
+@{
+    ViewData["Title"] = "Próximos Partidos";
+}
+
+<h1 class="text-center bg-dark text-white p-3 mb-4 rounded">
+    Próximos Partidos
+</h1>
+
+<div class="row g-3">
+    @foreach (var partido in Model)
+    {
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h4>@partido.Encuentro</h4>
+
+                    <p><strong>Fecha:</strong> @partido.Fecha</p>
+                    <p><strong>Hora:</strong> @partido.Hora</p>
+                    <p><strong>Lugar:</strong> @partido.Lugar</p>
+
+                    <div class="ratio ratio-16x9">
+                        <iframe src="@partido.Mapa" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

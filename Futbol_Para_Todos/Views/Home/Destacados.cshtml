@@ -1,0 +1,78 @@
+﻿@model List<JugadorDestacado>
+
+@{
+    ViewData["Title"] = "Destacados";
+    var asistencias = ViewBag.Asistencias as List<JugadorDestacado>;
+}
+
+<h1 class="text-center bg-dark text-white p-3 mb-4 rounded">
+    Clubes y Futbolistas Destacados
+</h1>
+
+<div class="row g-3">
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2>Goleadores</h2>
+
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Pos</th>
+                            <th>Nombre</th>
+                            <th>Equipo</th>
+                            <th>P</th>
+                            <th>G</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var jugador in Model)
+                        {
+                            <tr>
+                                <td>@jugador.Posicion</td>
+                                <td>@jugador.Nombre</td>
+                                <td>@jugador.Equipo</td>
+                                <td>@jugador.Partidos</td>
+                                <td><span class="badge bg-success">@jugador.Cantidad</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2>Asistencias</h2>
+
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Pos</th>
+                            <th>Nombre</th>
+                            <th>Equipo</th>
+                            <th>P</th>
+                            <th>A</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var jugador in asistencias)
+                        {
+                            <tr>
+                                <td>@jugador.Posicion</td>
+                                <td>@jugador.Nombre</td>
+                                <td>@jugador.Equipo</td>
+                                <td>@jugador.Partidos</td>
+                                <td><span class="badge bg-primary">@jugador.Cantidad</span></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
